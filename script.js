@@ -98,7 +98,7 @@
   // ── SMS SEQUENCER ──────────────────────────────────────────────────────────
   var messages = [
     { type: 'incoming', text: "My AC just stopped working and it’s 92 degrees out. Is anyone available tonight?" },
-    { type: 'outgoing', text: "Hi, this is Apex Mechanical’s AI receptionist. Our technicians are on call for emergencies tonight. What’s your address in Charlotte?" },
+    { type: 'outgoing', text: "Hi, this is Apex Mechanical. Our technicians are on call for emergencies tonight. What’s your address in Charlotte?" },
     { type: 'incoming', text: "4812 Sunridge Dr, off Rea Rd near Providence. House is already at 85 inside." },
     { type: 'outgoing', text: "We can dispatch a tech to your area tonight. You’ll get a text with your technician’s name and ETA in under 5 minutes." }
   ];
